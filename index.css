@@ -1,0 +1,371 @@
+/* Page entrance animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-entrance {
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+/* Universal Transitions */
+a,
+button,
+.btn,
+.nav-link,
+.dropdown-item {
+  transition: all 0.3s ease-in-out !important;
+}
+
+/* Body Color */
+body {
+  background-color: #8f8f8f;
+  margin: 0;
+  padding: 0;
+}
+
+#Mainheading {
+  font-family: "Marcellus", Roboto, sans-serif;
+  ;
+  font-weight: 400;
+}
+
+#navbarSupportedContent a {
+
+  font-family: "Marcellus", Roboto, sans-serif;
+  ;
+}
+
+/* Apply font to entire navbar */
+.navbar {
+  font-family: "Marcellus", Roboto, sans-serif;
+}
+
+/* Navbar links */
+.navbar .nav-link {
+  font-family: "Marcellus", Roboto, sans-serif;
+}
+
+/* Dropdown items */
+.navbar .dropdown-item {
+  font-family: "Marcellus", Roboto, sans-serif;
+}
+
+/* Brand / Heading */
+#Mainheading {
+  font-family: "Marcellus", Roboto, sans-serif;
+  font-weight: 400;
+}
+
+/* New Collections Section */
+.collection-heading {
+  font-family: 'Marcellus', serif;
+}
+
+.collection-text {
+  font-size: 0.9rem;
+}
+
+.carousel-img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.carousel-control-btn {
+  width: 5%;
+}
+
+.carousel-control-icon-bg {
+  background-color: #f1f1f1;
+  border-radius: 50%;
+}
+
+/* Services Section */
+.service-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #555;
+  transition: transform 0.3s ease;
+}
+
+.service-icon:hover {
+  transform: translateY(-5px);
+}
+
+.service-title {
+  font-family: 'Marcellus', serif;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.service-text {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Categories Section */
+.category-img {
+  height: 400px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.category-img:hover {
+  transform: scale(1.02);
+}
+
+.category-title {
+  font-family: 'Marcellus', serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  margin-top: 1rem;
+}
+
+/* Footer Section */
+footer {
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  background-color: #fff;
+}
+
+.insta-img {
+  height: 250px;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.insta-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.insta-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+.insta-button {
+  background-color: #222;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.insta-item:hover .insta-overlay {
+  opacity: 1;
+}
+
+.insta-item:hover .insta-img {
+  opacity: 0.8;
+}
+
+.footer-brand {
+  font-family: 'Marcellus', serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-desc {
+  color: #777;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.footer-heading {
+  font-family: 'Marcellus', serif;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+  color: #333;
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #999;
+}
+
+.social-icon {
+  color: #555;
+  font-size: 1.2rem;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #000;
+}
+
+.copyright-text {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.payment-icons svg {
+  margin-left: 10px;
+  color: #777;
+}
+
+/* Navbar Enhancements */
+.nav-item.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  border: 1px solid #eee;
+  border-radius: 0;
+  margin-top: 0 !important;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown-item {
+  font-size: 0.85rem;
+  padding: 8px 0;
+  letter-spacing: 1px;
+  color: #333;
+  background: none !important;
+  transition: color 0.3s;
+}
+
+.dropdown-item:hover {
+  color: #888;
+}
+
+/* Fullscreen Search Modal */
+.modal-fullscreen {
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.modal-fullscreen .modal-content {
+  background: transparent;
+  border: none;
+}
+
+.search-input-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.search-input {
+  font-size: 2rem;
+  border: none;
+  border-bottom: 2px solid #eee;
+  border-radius: 0;
+  padding: 20px 0;
+  font-family: 'Marcellus', serif;
+  width: 100%;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.search-icon-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+}
+
+.browse-categories-title {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: #999;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.category-links {
+  font-family: 'Marcellus', serif;
+  font-size: 1.5rem;
+}
+
+.category-links a {
+  color: #333;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.category-links span {
+  color: #ccc;
+  font-weight: 300;
+}
+
+.category-links a:hover {
+  color: #888;
+}
+
+.btn-close-search {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  z-index: 1060;
+}
+
+/* Wishlist Offcanvas */
+.offcanvas {
+  border-left: none;
+}
+
+.offcanvas-header {
+  border-bottom: 1px solid #eee;
+  padding: 30px;
+}
+
+.offcanvas-title {
+  font-family: 'Marcellus', serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.offcanvas-body {
+  padding: 30px;
+}
+
+.empty-wishlist-text {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 20px;
+}
