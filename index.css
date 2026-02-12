@@ -386,4 +386,7 @@ color: #d0caca;
 .btn-close-search {
   color: #d0caca;   
 }
+.dropdown-item {
+  color: black !important;   /* Change to any color */
+}
 
